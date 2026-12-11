@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath AI - Exams & Opportunities</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="careers.css">
+    <link rel="stylesheet" href="exams.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <div class="app-content">
+            <div id="headerMount"></div>
+
+            <main class="page-main">
+                <section class="card db-status" id="dbStatus" aria-live="polite"></section>
+
+                <section class="card filters" aria-label="Search and filters">
+                    <div class="filter-grid">
+                        <div class="field">
+                            <label for="searchInput">Search by name or subject</label>
+                            <input id="searchInput" type="search" placeholder="e.g. JEE, law, English, UPSC">
+                        </div>
+                        <div class="field">
+                            <label for="scopeFilter">Where it is held</label>
+                            <select id="scopeFilter">
+                                <option value="">All</option>
+                                <option value="india">India</option>
+                                <option value="outside">Outside India or global</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="sectionFilter">Section</label>
+                            <select id="sectionFilter"><option value="">All sections</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="kindFilter">Type</label>
+                            <select id="kindFilter"><option value="">All types</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="difficultyFilter">Difficulty (dataset rating)</label>
+                            <select id="difficultyFilter">
+                                <option value="">Any</option>
+                                <option>Moderate</option>
+                                <option>High</option>
+                                <option>Very High</option>
+                                <option>Extreme</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="sortSelect">Sort by</label>
+                            <select id="sortSelect">
+                                <option value="name">Name (A to Z)</option>
+                                <option value="section">Section</option>
+                                <option value="difficulty">Difficulty (highest first)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="filter-footer">
+                        <label class="checkbox-row"><input type="checkbox" id="favOnly"> Show saved only</label>
+                        <button class="btn btn-ghost" id="resetFilters" type="button">Reset filters</button>
+                    </div>
+                </section>
+
+                <div class="results-bar">
+                    <span id="resultCount" aria-live="polite"></span>
+                </div>
+
+                <section class="career-grid" id="examGrid" aria-live="polite"></section>
+            </main>
+        </div>
+    </div>
+
+    <div class="toast-host" id="toasts"></div>
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="nav.js"></script>
+    <script src="exam-data.js"></script>
+    <script src="favourites.js"></script>
+    <script src="exams.js"></script>
+</body>
+
+</html>

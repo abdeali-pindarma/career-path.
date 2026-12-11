@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath AI - My Career Roadmap</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="careers.css">
+    <link rel="stylesheet" href="exams.css">
+    <link rel="stylesheet" href="roadmap.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <div class="app-content">
+            <div id="headerMount"></div>
+
+            <main class="page-main">
+                <section class="card">
+                    <h2>Choose a career</h2>
+                    <p class="muted small">Pick a career to see its possible pathways. Each pathway is one option, not a required route.</p>
+                    <div class="roadmap-picker">
+                        <div class="field">
+                            <label for="careerSelect">Career</label>
+                            <select id="careerSelect"><option value="">Select a career</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="careerSearch">Or search</label>
+                            <input id="careerSearch" type="search" placeholder="e.g. engineer, teacher">
+                        </div>
+                    </div>
+                </section>
+
+                <section class="card hidden" id="savedCard" aria-label="Your roadmaps">
+                    <h2>Your roadmaps</h2>
+                    <div id="savedList"></div>
+                </section>
+
+                <div id="roadmapArea"></div>
+            </main>
+        </div>
+    </div>
+
+    <div class="toast-host" id="toasts"></div>
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="nav.js"></script>
+    <script src="career-validator.js"></script>
+    <script src="exam-data.js"></script>
+    <script src="roadmap-builder.js"></script>
+    <script src="roadmap.js"></script>
+</body>
+
+</html>

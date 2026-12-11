@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath AI - Explore Careers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="careers.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <div class="app-content">
+            <div id="headerMount"></div>
+
+            <main class="page-main">
+                <section class="card db-status" id="dbStatus" aria-live="polite"></section>
+
+                <section class="card filters" aria-label="Search and filters">
+                    <div class="filter-grid">
+                        <div class="field">
+                            <label for="searchInput">Search by name or keyword</label>
+                            <input id="searchInput" type="search" placeholder="e.g. engineer, design, law">
+                        </div>
+                        <div class="field">
+                            <label for="interestInput">Search by interest</label>
+                            <input id="interestInput" type="search" placeholder="e.g. biology, drawing">
+                        </div>
+                        <div class="field">
+                            <label for="categoryFilter">Category</label>
+                            <select id="categoryFilter"><option value="">All categories</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="streamFilter">Stream</label>
+                            <select id="streamFilter">
+                                <option value="">All streams</option>
+                                <option>Science</option>
+                                <option>Commerce</option>
+                                <option>Arts / Humanities</option>
+                                <option>Vocational</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="entryFilter">Qualification to start</label>
+                            <select id="entryFilter">
+                                <option value="">Any</option>
+                                <option>Class 10</option>
+                                <option>Class 12</option>
+                                <option>Graduation</option>
+                                <option>Postgraduate</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="sortSelect">Sort by</label>
+                            <select id="sortSelect">
+                                <option value="name">Name (A to Z)</option>
+                                <option value="category">Category</option>
+                                <option value="entry">Qualification level</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="filter-footer">
+                        <label class="checkbox-row"><input type="checkbox" id="favOnly"> Show saved only</label>
+                        <button class="btn btn-ghost" id="resetFilters" type="button">Reset filters</button>
+                    </div>
+                </section>
+
+                <div class="results-bar">
+                    <span id="resultCount" aria-live="polite"></span>
+                    <button class="btn btn-primary" id="compareOpenBtn" type="button" disabled>Compare selected (0)</button>
+                </div>
+
+                <section class="career-grid" id="careerGrid" aria-live="polite"></section>
+
+                <section class="card compare-panel hidden" id="comparePanel" aria-label="Career comparison">
+                    <div class="compare-head">
+                        <h2>Career comparison</h2>
+                        <button class="btn btn-ghost" id="compareCloseBtn" type="button">Close</button>
+                    </div>
+                    <div class="table-wrap" id="compareTable"></div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <div class="toast-host" id="toasts"></div>
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="nav.js"></script>
+    <script src="career-validator.js"></script>
+    <script src="favourites.js"></script>
+    <script src="careers.js"></script>
+</body>
+
+</html>

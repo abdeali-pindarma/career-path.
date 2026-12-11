@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CareerPath AI helps Indian students explore careers, colleges and entrance exams.">
+    <title>CareerPath AI - Discover Your Potential</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+</head>
+
+<body>
+    <div class="landing">
+        <nav class="landing-nav" aria-label="Site">
+            <a class="landing-brand" href="landing.html">Career<span>Path</span> AI</a>
+            <div class="landing-links">
+                <a class="plain hide-sm" href="#features">Features</a>
+                <a class="plain hide-sm" href="#how">How it works</a>
+                <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+                <a class="plain" id="signInLink" href="index.html">Sign in</a>
+                <a class="btn btn-primary" id="primaryCta" href="index.html?tab=register">Get started</a>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <h1>Discover Your Potential. <span>Explore Your Future.</span></h1>
+            <p class="lead">
+                CareerPath AI helps students understand their interests, explore careers and colleges across India, and plan the exams that lead there.
+            </p>
+            <div class="cta-row">
+                <a class="btn btn-primary" id="heroCta" href="index.html?tab=register">Create your free profile</a>
+                <a class="btn btn-ghost" href="#features">See what's inside</a>
+            </div>
+        </header>
+
+        <section class="section" id="features">
+            <h2>What you can do</h2>
+            <p class="sub">Some sections are live now. The rest are being built and show an information page until they are ready.</p>
+            <div class="feature-grid" id="featureGrid">
+                <div class="feature-card">
+                    <div class="icon" aria-hidden="true">👤</div>
+                    <h3>Personal profile</h3>
+                    <p>Tell us your class, stream, state, language and interests. Update them any time.</p>
+                    <span class="pill live">Available now</span>
+                </div>
+                <div class="feature-card">
+                    <div class="icon" aria-hidden="true">📊</div>
+                    <h3>Your dashboard</h3>
+                    <p>See your profile at a glance, with a completeness score and quick links to every section.</p>
+                    <span class="pill live">Available now</span>
+                </div>
+                <!-- Feature cards are added from features.js by landing.js -->
+            </div>
+        </section>
+
+        <section class="section" id="how" style="padding-top:1rem">
+            <h2>How it works</h2>
+            <p class="sub">Three steps from first visit to a clear plan.</p>
+            <div class="steps">
+                <div class="step">
+                    <div class="num">1</div>
+                    <h3>Create your profile</h3>
+                    <p>Share your class, stream, state and interests. It takes about two minutes.</p>
+                </div>
+                <div class="step">
+                    <div class="num">2</div>
+                    <h3>Explore options</h3>
+                    <p>Browse careers, colleges and exams that fit what you told us. Each result links to official sources.</p>
+                </div>
+                <div class="step">
+                    <div class="num">3</div>
+                    <h3>Plan your path</h3>
+                    <p>Turn your choices into a roadmap with milestones you can track.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:1rem">
+            <div class="cta-band">
+                <h2>Start with your profile</h2>
+                <p>Free to use. Your data stays in your browser during this demo.</p>
+                <div class="cta-row">
+                    <a class="btn btn-primary" id="bottomCta" href="index.html?tab=register">Create account</a>
+                    <a class="btn btn-ghost" href="index.html">I already have an account</a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="landing-footer">
+            CareerPath AI is a demo build. Accounts are stored only in this browser and are not secure authentication. Always check official websites for exam dates, eligibility and fees.
+        </footer>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="nav.js"></script>
+    <script src="landing.js"></script>
+</body>
+
+</html>

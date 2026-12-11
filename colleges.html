@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath AI - Find Your College</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="careers.css">
+    <link rel="stylesheet" href="colleges.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <div class="app-content">
+            <div id="headerMount"></div>
+
+            <main class="page-main">
+                <section class="card db-status" id="dbStatus" aria-live="polite"></section>
+
+                <div class="mode-switch" role="tablist" aria-label="Browse mode">
+                    <button class="tab active" type="button" id="modeAll" role="tab" aria-selected="true">All colleges</button>
+                    <button class="tab" type="button" id="modeMatch" role="tab" aria-selected="false">Matches for my profile</button>
+                </div>
+
+                <section class="card filters" aria-label="Search and filters" id="filterPanel">
+                    <div class="filter-grid">
+                        <div class="field">
+                            <label for="searchInput">Search by college name</label>
+                            <input id="searchInput" type="search" placeholder="e.g. Institute, Jaipur, Medical">
+                        </div>
+                        <div class="field">
+                            <label for="stateFilter">State</label>
+                            <select id="stateFilter"><option value="">All states and UTs</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="streamFilter">Stream</label>
+                            <select id="streamFilter"><option value="">All streams</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="ratingFilter">Minimum rating</label>
+                            <select id="ratingFilter">
+                                <option value="0">Any rating</option>
+                                <option value="6">6 and above</option>
+                                <option value="7">7 and above</option>
+                                <option value="8">8 and above</option>
+                                <option value="9">9 and above</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="sortSelect">Sort by</label>
+                            <select id="sortSelect">
+                                <option value="rating">Rating (highest first)</option>
+                                <option value="placement">Placement score (highest first)</option>
+                                <option value="academic">Academic score (highest first)</option>
+                                <option value="name">Name (A to Z)</option>
+                                <option value="ugfee">UG fee (lowest first)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="filter-footer">
+                        <label class="checkbox-row"><input type="checkbox" id="favOnly"> Show saved only</label>
+                        <button class="btn btn-ghost" id="resetFilters" type="button">Reset filters</button>
+                    </div>
+                    <p class="muted small" id="matchNote"></p>
+                </section>
+
+                <div class="results-bar">
+                    <span id="resultCount" aria-live="polite"></span>
+                    <button class="btn btn-primary" id="compareOpenBtn" type="button" disabled>Compare selected (0)</button>
+                </div>
+
+                <section class="career-grid" id="collegeGrid" aria-live="polite"></section>
+                <div class="load-more-wrap"><button class="btn btn-ghost hidden" id="loadMoreBtn" type="button">Show more</button></div>
+
+                <section class="card compare-panel hidden" id="comparePanel" aria-label="College comparison">
+                    <div class="compare-head">
+                        <h2>College comparison</h2>
+                        <button class="btn btn-ghost" id="compareCloseBtn" type="button">Close</button>
+                    </div>
+                    <div class="table-wrap" id="compareTable"></div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <div class="toast-host" id="toasts"></div>
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="nav.js"></script>
+    <script src="college-data.js"></script>
+    <script src="favourites.js"></script>
+    <script src="colleges.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath AI - Career Counsellor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="counsellor.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <div class="app-content">
+            <div id="headerMount"></div>
+
+            <main class="page-main">
+                <div class="counsellor-layout">
+                    <section class="card chat-panel" aria-label="Conversation">
+                        <div class="chat-toolbar">
+                            <span class="pill" id="modeBadge">Connecting...</span>
+                            <span class="muted" id="progressLabel">Assessment progress: 0%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-fill" id="progressFill" style="width:0%"></div>
+                        </div>
+
+                        <div class="demo-banner hidden" id="demoBanner"></div>
+
+                        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+
+                        <div class="suggestions" id="suggestions"></div>
+
+                        <form class="chat-input" id="chatForm" autocomplete="off">
+                            <input id="chatInput" type="text" maxlength="1500" placeholder="Type your answer..." aria-label="Your answer" disabled>
+                            <button class="btn btn-primary" type="submit" id="sendBtn" disabled>Send</button>
+                        </form>
+
+                        <div class="chat-actions">
+                            <button class="btn btn-ghost" id="regenBtn" disabled>Regenerate reply</button>
+                            <button class="btn btn-ghost" id="clearBtn">Clear conversation</button>
+                        </div>
+
+                        <p class="disclaimer">
+                            Recommendations are exploratory. They are not a diagnosis of your aptitude or a guarantee of success, and you are free to choose any career. Check exam details on official websites.
+                        </p>
+                    </section>
+
+                    <aside class="side-panel">
+                        <section class="card">
+                            <h2>Your report</h2>
+                            <p class="muted" id="reportHint">Your career suitability report appears here once the assessment is complete.</p>
+                            <div id="reportArea"></div>
+                            <div class="chat-actions">
+                                <button class="btn btn-primary" id="saveReportBtn" disabled>Save report</button>
+                                <button class="btn btn-ghost" id="pdfBtn" disabled>Print / save as PDF</button>
+                            </div>
+                        </section>
+
+                        <section class="card">
+                            <h2>Saved reports</h2>
+                            <div id="savedList">
+                                <p class="empty">No saved reports yet.</p>
+                            </div>
+                        </section>
+                    </aside>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <div class="toast-host" id="toasts"></div>
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="nav.js"></script>
+    <script src="ai-counsellor.js"></script>
+</body>
+
+</html>

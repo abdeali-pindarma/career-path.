@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath AI - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <div class="app-content">
+            <div id="headerMount"></div>
+
+            <main class="page-main" id="pageMain">
+                <section class="welcome">
+                    <h1 id="welcomeTitle">Welcome</h1>
+                    <p id="welcomeSub"></p>
+                </section>
+
+                <section class="stats" aria-label="Profile summary">
+                    <div class="stat">
+                        <div class="label">Current level</div>
+                        <div class="value" id="statLevel">-</div>
+                    </div>
+                    <div class="stat">
+                        <div class="label">Stream</div>
+                        <div class="value" id="statStream">-</div>
+                    </div>
+                    <div class="stat">
+                        <div class="label">Profile completeness</div>
+                        <div class="value" id="statComplete">0%</div>
+                    </div>
+                    <div class="stat">
+                        <div class="label">Interests added</div>
+                        <div class="value" id="statInterests">0</div>
+                    </div>
+                </section>
+
+                <section class="cards">
+                    <div class="card">
+                        <h2>👤 Student profile</h2>
+                        <div id="profileSummary"></div>
+                        <div class="modal-actions" style="justify-content:flex-start">
+                            <button class="btn btn-primary" id="editProfileBtn">Edit profile</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>🎯 Academic interests</h2>
+                        <p class="muted">Interests you entered at sign-up. The AI counsellor uses these to shape its questions.</p>
+                        <div class="chips" id="interestChips"></div>
+                    </div>
+
+                    <div class="card">
+                        <h2>📈 Profile completeness</h2>
+                        <p class="muted" id="completeText"></p>
+                        <div class="progress">
+                            <div class="progress-fill" id="completeFill" style="width:0%"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section style="margin-top:2rem">
+                    <h2>Explore</h2>
+                    <p class="muted">Sections marked "Coming soon" are not built yet. Each one opens an information page.</p>
+                    <div class="quick-grid" id="quickGrid"></div>
+                </section>
+
+                <section class="card" style="margin-top:2rem">
+                    <h2>⚙️ Account</h2>
+                    <p class="muted">You can delete your account and all data stored in this browser.</p>
+                    <button class="btn btn-danger" id="deleteAccountBtn">Delete account</button>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- Edit profile modal -->
+    <div class="modal hidden" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+        <form class="modal-card" id="profileForm" novalidate>
+            <h2 id="profileModalTitle">Edit profile</h2>
+
+            <div class="field">
+                <label for="editName">Full name</label>
+                <input id="editName" required>
+                <div class="error" data-error-for="editName"></div>
+            </div>
+            <div class="grid-2">
+                <div class="field">
+                    <label for="editQualification">Current class / qualification</label>
+                    <select id="editQualification">
+                        <option>Class 10</option>
+                        <option>Class 11</option>
+                        <option>Class 12</option>
+                        <option>Undergraduate</option>
+                        <option>Postgraduate</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="editStream">Stream</label>
+                    <select id="editStream">
+                        <option>Science</option>
+                        <option>Commerce</option>
+                        <option>Arts / Humanities</option>
+                        <option>Vocational</option>
+                        <option>Not decided yet</option>
+                    </select>
+                </div>
+            </div>
+            <div class="grid-2">
+                <div class="field">
+                    <label for="editState">State</label>
+                    <input id="editState">
+                </div>
+                <div class="field">
+                    <label for="editLanguage">Preferred language</label>
+                    <select id="editLanguage">
+                        <option>English</option>
+                        <option>Hindi</option>
+                    </select>
+                </div>
+            </div>
+            <div class="field">
+                <label for="editInterests">Academic interests</label>
+                <input id="editInterests" placeholder="Separate with commas">
+            </div>
+            <div class="field">
+                <label for="editMarks">Recent marks or percentage</label>
+                <input id="editMarks">
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" class="btn btn-ghost" id="cancelEditBtn">Cancel</button>
+                <button type="submit" class="btn btn-primary">Save changes</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Delete confirmation -->
+    <div class="modal hidden" id="deleteModal" role="dialog" aria-modal="true" aria-labelledby="deleteTitle">
+        <div class="modal-card">
+            <h2 id="deleteTitle">Delete your account?</h2>
+            <p class="muted">This removes your profile and all saved data from this browser. This cannot be undone.</p>
+            <div class="modal-actions">
+                <button class="btn btn-ghost" id="cancelDeleteBtn">Cancel</button>
+                <button class="btn btn-danger" id="confirmDeleteBtn">Yes, delete</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-host" id="toasts"></div>
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="nav.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

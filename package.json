@@ -1,0 +1,17 @@
+{
+  "name": "careerpath-ai-backend",
+  "version": "0.2.0",
+  "private": true,
+  "description": "CareerPath AI backend: serves the frontend and proxies AI counsellor requests to OpenAI.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --env-file=.env server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

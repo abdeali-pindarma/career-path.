@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "doctor-mbbs",
+    "name": "Doctor (MBBS)",
+    "category": "Medical and Healthcare",
+    "industry": "Healthcare",
+    "description": "Diagnoses and treats illness and injury. Doctors work in hospitals, clinics and public health services.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Science"
+    ],
+    "interests": [
+      "biology",
+      "helping people",
+      "patient care"
+    ],
+    "required_qualifications": [
+      "Class 12 with Physics, Chemistry and Biology",
+      "Qualifying result in NEET UG"
+    ],
+    "school_subjects": [
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "English"
+    ],
+    "ug_options": [
+      "MBBS (5.5 years, including a one-year internship)"
+    ],
+    "pg_options": [
+      "MD / MS (entry through NEET PG)",
+      "DNB (entry through NEET PG)"
+    ],
+    "entrance_exams": [
+      "NEET UG"
+    ],
+    "skills": [
+      "Clinical reasoning",
+      "Empathy and communication",
+      "Attention to detail",
+      "Stamina for long hours"
+    ],
+    "career_progression": [
+      "Intern",
+      "Medical officer",
+      "Specialist or consultant"
+    ],
+    "employment_sectors": [
+      "Government hospitals",
+      "Private hospitals",
+      "Clinics",
+      "Public health"
+    ],
+    "government_jobs": [
+      "Medical officer posts through state public service commissions",
+      "Faculty posts in government medical colleges"
+    ],
+    "higher_education": [
+      "Super-specialisation (DM / MCh)",
+      "Public health (MPH)"
+    ],
+    "related_careers": [
+      "pharmacist"
+    ],
+    "official_resources": [
+      {
+        "label": "National Medical Commission",
+        "url": "https://www.nmc.org.in"
+      },
+      {
+        "label": "National Testing Agency (NEET)",
+        "url": "https://nta.ac.in"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "civil-engineer",
+    "name": "Civil Engineer",
+    "category": "Engineering and Technology",
+    "industry": "Construction and infrastructure",
+    "description": "Plans, designs and supervises roads, bridges, buildings and water systems.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Science"
+    ],
+    "interests": [
+      "mathematics",
+      "building",
+      "problem solving",
+      "design"
+    ],
+    "required_qualifications": [
+      "Class 12 with Physics, Chemistry and Mathematics",
+      "Qualifying score in JEE Main or a state engineering entrance exam"
+    ],
+    "school_subjects": [
+      "Mathematics",
+      "Physics",
+      "Chemistry"
+    ],
+    "ug_options": [
+      "B.Tech / B.E. in Civil Engineering (4 years)"
+    ],
+    "pg_options": [
+      "M.Tech / M.E. in Structural or Geotechnical Engineering"
+    ],
+    "entrance_exams": [
+      "JEE Main",
+      "State engineering entrance exams",
+      "GATE (for postgraduate study and some public sector jobs)"
+    ],
+    "skills": [
+      "Structural analysis",
+      "Drawing and CAD software",
+      "Project management",
+      "Teamwork on site"
+    ],
+    "career_progression": [
+      "Junior engineer",
+      "Assistant engineer",
+      "Project manager or chief engineer"
+    ],
+    "employment_sectors": [
+      "Construction firms",
+      "Public works departments",
+      "Railways",
+      "Consulting firms"
+    ],
+    "government_jobs": [
+      "Junior engineer posts through SSC and state recruitment",
+      "Public sector undertakings through GATE"
+    ],
+    "higher_education": [
+      "M.Tech",
+      "MBA in construction management"
+    ],
+    "related_careers": [
+      "architect",
+      "software-engineer"
+    ],
+    "official_resources": [
+      {
+        "label": "All India Council for Technical Education",
+        "url": "https://www.aicte-india.org"
+      },
+      {
+        "label": "Staff Selection Commission",
+        "url": "https://ssc.nic.in"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "software-engineer",
+    "name": "Software Engineer",
+    "category": "Computer Science and Artificial Intelligence",
+    "industry": "Information technology",
+    "description": "Designs, builds and tests software applications and systems for companies, products and public services.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Science",
+      "Any stream"
+    ],
+    "interests": [
+      "computers",
+      "logic",
+      "problem solving",
+      "building apps"
+    ],
+    "required_qualifications": [
+      "Class 12 (Mathematics recommended)",
+      "Entrance or admission through a university or institute"
+    ],
+    "school_subjects": [
+      "Mathematics",
+      "Computer Science",
+      "English"
+    ],
+    "ug_options": [
+      "B.Tech / B.E. in Computer Science (4 years)",
+      "BCA (3 years)",
+      "B.Sc Computer Science (3 years)"
+    ],
+    "pg_options": [
+      "M.Tech in Computer Science",
+      "MCA"
+    ],
+    "entrance_exams": [
+      "JEE Main (for B.Tech)",
+      "GATE (for postgraduate study)",
+      "University-specific tests for BCA and B.Sc"
+    ],
+    "skills": [
+      "Programming",
+      "Data structures and algorithms",
+      "Version control",
+      "Clear written communication"
+    ],
+    "career_progression": [
+      "Trainee or graduate engineer",
+      "Software developer",
+      "Senior engineer or technical lead"
+    ],
+    "employment_sectors": [
+      "IT services companies",
+      "Product companies",
+      "Startups",
+      "Government technology units"
+    ],
+    "government_jobs": [
+      "Technical posts in public sector IT units through recruitment exams"
+    ],
+    "higher_education": [
+      "M.Tech",
+      "MCA",
+      "Industry certifications in cloud and security"
+    ],
+    "related_careers": [
+      "data-scientist",
+      "civil-engineer"
+    ],
+    "official_resources": [
+      {
+        "label": "All India Council for Technical Education",
+        "url": "https://www.aicte-india.org"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "data-scientist",
+    "name": "Data Scientist",
+    "category": "Computer Science and Artificial Intelligence",
+    "industry": "Analytics and artificial intelligence",
+    "description": "Collects and analyses data, builds statistical and machine learning models, and explains results to decision makers.",
+    "entry_level": "Graduation",
+    "streams": [
+      "Science",
+      "Any stream"
+    ],
+    "interests": [
+      "statistics",
+      "mathematics",
+      "patterns in data",
+      "research"
+    ],
+    "required_qualifications": [
+      "Graduation in Mathematics, Statistics, Computer Science or a related field"
+    ],
+    "school_subjects": [
+      "Mathematics",
+      "Statistics",
+      "Computer Science"
+    ],
+    "ug_options": [
+      "B.Sc in Mathematics or Statistics",
+      "B.Tech in Computer Science",
+      "BCA"
+    ],
+    "pg_options": [
+      "M.Sc Data Science",
+      "M.Tech in Artificial Intelligence",
+      "MBA in Business Analytics"
+    ],
+    "entrance_exams": [
+      "No single national entrance exam. Postgraduate programmes set their own selection tests and interviews."
+    ],
+    "skills": [
+      "Python or R",
+      "Statistics",
+      "Machine learning",
+      "Data visualisation"
+    ],
+    "career_progression": [
+      "Data analyst",
+      "Data scientist",
+      "Lead data scientist or manager"
+    ],
+    "employment_sectors": [
+      "Banking and finance",
+      "E-commerce",
+      "Healthcare analytics",
+      "Research organisations"
+    ],
+    "government_jobs": [
+      "Data and analytics posts in public sector organisations through recruitment exams"
+    ],
+    "higher_education": [
+      "PhD in Statistics or Machine Learning",
+      "Specialist certifications in analytics"
+    ],
+    "related_careers": [
+      "software-engineer",
+      "bank-probationary-officer"
+    ],
+    "official_resources": [
+      {
+        "label": "Check university and institute admission pages for postgraduate programmes",
+        "url": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "chartered-accountant",
+    "name": "Chartered Accountant",
+    "category": "Commerce and Finance",
+    "industry": "Accounting and finance",
+    "description": "Audits accounts, advises on tax and financial reporting, and manages compliance for businesses and individuals.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Commerce",
+      "Any stream"
+    ],
+    "interests": [
+      "accounts",
+      "numbers",
+      "taxation",
+      "business"
+    ],
+    "required_qualifications": [
+      "Class 12 (any stream; Commerce preferred)",
+      "Registration for the CA Foundation course with the ICAI"
+    ],
+    "school_subjects": [
+      "Accountancy",
+      "Business Studies",
+      "Economics",
+      "Mathematics"
+    ],
+    "ug_options": [
+      "B.Com (optional, alongside CA training)"
+    ],
+    "pg_options": [
+      "CA Final is the professional qualification; an MBA or M.Com is optional"
+    ],
+    "entrance_exams": [
+      "CA Foundation, Intermediate and Final examinations conducted by the ICAI"
+    ],
+    "skills": [
+      "Accounting standards",
+      "Tax law",
+      "Analytical thinking",
+      "Ethics and confidentiality"
+    ],
+    "career_progression": [
+      "Articled assistant",
+      "Qualified chartered accountant",
+      "Partner or CFO"
+    ],
+    "employment_sectors": [
+      "Audit firms",
+      "Corporate finance teams",
+      "Tax consultancy",
+      "Banks"
+    ],
+    "government_jobs": [
+      "Audit and accounts posts through central and state recruitment"
+    ],
+    "higher_education": [
+      "MBA in Finance",
+      "Certifications in forensic audit or taxation"
+    ],
+    "related_careers": [
+      "bank-probationary-officer",
+      "civil-services-officer"
+    ],
+    "official_resources": [
+      {
+        "label": "Institute of Chartered Accountants of India",
+        "url": "https://www.icai.org"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "lawyer",
+    "name": "Lawyer (Advocate)",
+    "category": "Law and Legal Studies",
+    "industry": "Legal services",
+    "description": "Advises clients on legal matters and represents them in courts, tribunals and negotiations.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Any stream"
+    ],
+    "interests": [
+      "debate",
+      "justice",
+      "reading",
+      "writing",
+      "public speaking"
+    ],
+    "required_qualifications": [
+      "Class 12 for five-year integrated law programmes",
+      "Graduation for the three-year LLB programme",
+      "Enrolment with a State Bar Council is required to practise"
+    ],
+    "school_subjects": [
+      "English",
+      "History",
+      "Political Science",
+      "Economics"
+    ],
+    "ug_options": [
+      "BA LLB (5 years)",
+      "BBA LLB (5 years)",
+      "B.Com LLB (5 years)",
+      "LLB (3 years, after graduation)"
+    ],
+    "pg_options": [
+      "LLM"
+    ],
+    "entrance_exams": [
+      "CLAT",
+      "AILET",
+      "State-level law entrance exams"
+    ],
+    "skills": [
+      "Legal research",
+      "Writing and drafting",
+      "Oral argument",
+      "Negotiation"
+    ],
+    "career_progression": [
+      "Junior advocate",
+      "Senior advocate",
+      "Judge or legal officer through judicial service exams"
+    ],
+    "employment_sectors": [
+      "Courts and chambers",
+      "Corporate legal teams",
+      "Law firms",
+      "Public interest and NGO work"
+    ],
+    "government_jobs": [
+      "Judicial services through state public service commissions",
+      "Legal officer posts in public sector undertakings"
+    ],
+    "higher_education": [
+      "LLM",
+      "Certifications in arbitration or intellectual property"
+    ],
+    "related_careers": [
+      "civil-services-officer",
+      "journalist"
+    ],
+    "official_resources": [
+      {
+        "label": "Bar Council of India",
+        "url": "https://www.barcouncilofindia.org"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "school-teacher",
+    "name": "School Teacher",
+    "category": "Education and Teaching",
+    "industry": "Education",
+    "description": "Teaches school students, plans lessons, assesses progress and supports students' growth outside the classroom.",
+    "entry_level": "Graduation",
+    "streams": [
+      "Any stream"
+    ],
+    "interests": [
+      "teaching",
+      "children",
+      "communication",
+      "helping others learn"
+    ],
+    "required_qualifications": [
+      "Graduation with the subject taught",
+      "B.Ed or equivalent teacher training qualification"
+    ],
+    "school_subjects": [
+      "English",
+      "Mathematics",
+      "Science",
+      "Social Studies (or the subject you want to teach)"
+    ],
+    "ug_options": [
+      "Graduation in the subject you want to teach (3 years)",
+      "Integrated B.Ed programmes"
+    ],
+    "pg_options": [
+      "M.Ed",
+      "M.A or M.Sc in the teaching subject"
+    ],
+    "entrance_exams": [
+      "CTET (Central Teacher Eligibility Test)",
+      "State teacher eligibility tests (TET)",
+      "University entrance for B.Ed programmes"
+    ],
+    "skills": [
+      "Lesson planning",
+      "Patience and communication",
+      "Classroom management",
+      "Assessment design"
+    ],
+    "career_progression": [
+      "Assistant teacher",
+      "Senior teacher",
+      "Head of department or principal"
+    ],
+    "employment_sectors": [
+      "Government schools",
+      "Private schools",
+      "Coaching institutes",
+      "Online education"
+    ],
+    "government_jobs": [
+      "Teacher posts through state recruitment exams and central schools"
+    ],
+    "higher_education": [
+      "M.Ed",
+      "Education research"
+    ],
+    "related_careers": [
+      "journalist",
+      "civil-services-officer"
+    ],
+    "official_resources": [
+      {
+        "label": "Central Board of Secondary Education (for CTET notices)",
+        "url": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "architect",
+    "name": "Architect",
+    "category": "Architecture and Design",
+    "industry": "Built environment",
+    "description": "Designs buildings and spaces, prepares drawings and plans, and manages construction to meet safety and planning rules.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Science"
+    ],
+    "interests": [
+      "design",
+      "drawing",
+      "building",
+      "creativity"
+    ],
+    "required_qualifications": [
+      "Class 12 with Mathematics",
+      "Qualifying score in NATA or JEE Main Paper 2"
+    ],
+    "school_subjects": [
+      "Mathematics",
+      "Physics",
+      "Drawing",
+      "English"
+    ],
+    "ug_options": [
+      "B.Arch (5 years)"
+    ],
+    "pg_options": [
+      "M.Arch",
+      "M.Plan (urban planning)"
+    ],
+    "entrance_exams": [
+      "NATA",
+      "JEE Main Paper 2 (B.Arch)"
+    ],
+    "skills": [
+      "Sketching and drawing",
+      "CAD and 3D modelling",
+      "Building regulations",
+      "Client communication"
+    ],
+    "career_progression": [
+      "Junior architect",
+      "Project architect",
+      "Principal architect or firm owner"
+    ],
+    "employment_sectors": [
+      "Architecture firms",
+      "Real estate developers",
+      "Urban planning departments",
+      "Interior design firms"
+    ],
+    "government_jobs": [
+      "Architect and town planner posts through public service commissions and development authorities"
+    ],
+    "higher_education": [
+      "M.Arch",
+      "Urban design or sustainable design courses"
+    ],
+    "related_careers": [
+      "civil-engineer",
+      "graphic-designer"
+    ],
+    "official_resources": [
+      {
+        "label": "Council of Architecture",
+        "url": "https://www.coa.gov.in"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "pharmacist",
+    "name": "Pharmacist",
+    "category": "Medical and Healthcare",
+    "industry": "Pharmaceuticals and healthcare",
+    "description": "Dispenses medicines, advises patients on their safe use, and works in hospitals, pharmacies and drug companies.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Science"
+    ],
+    "interests": [
+      "chemistry",
+      "biology",
+      "health",
+      "medicines"
+    ],
+    "required_qualifications": [
+      "Class 12 with Physics, Chemistry and Biology (or Mathematics for some programmes)",
+      "Registration with the State Pharmacy Council to practise"
+    ],
+    "school_subjects": [
+      "Chemistry",
+      "Biology",
+      "Physics",
+      "Mathematics"
+    ],
+    "ug_options": [
+      "B.Pharm (4 years)",
+      "D.Pharm (2 years)"
+    ],
+    "pg_options": [
+      "M.Pharm",
+      "Pharm.D"
+    ],
+    "entrance_exams": [
+      "State pharmacy entrance exams",
+      "GPAT (for postgraduate study)"
+    ],
+    "skills": [
+      "Drug interactions",
+      "Dispensing accuracy",
+      "Patient communication",
+      "Record keeping"
+    ],
+    "career_progression": [
+      "Pharmacist",
+      "Clinical pharmacist",
+      "Pharmacy manager or regulatory officer"
+    ],
+    "employment_sectors": [
+      "Hospitals",
+      "Retail pharmacies",
+      "Pharmaceutical manufacturers",
+      "Drug regulators"
+    ],
+    "government_jobs": [
+      "Pharmacist posts in government hospitals and public health services"
+    ],
+    "higher_education": [
+      "M.Pharm",
+      "Pharm.D",
+      "Research in pharmaceutical sciences"
+    ],
+    "related_careers": [
+      "doctor-mbbs",
+      "data-scientist"
+    ],
+    "official_resources": [
+      {
+        "label": "Pharmacy Council of India",
+        "url": "https://www.pci.nic.in"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "civil-services-officer",
+    "name": "Civil Services Officer (IAS / IPS / IFS)",
+    "category": "Government Services",
+    "industry": "Public administration",
+    "description": "Runs government departments, implements policy and manages districts, police and foreign service postings.",
+    "entry_level": "Graduation",
+    "streams": [
+      "Any stream"
+    ],
+    "interests": [
+      "public service",
+      "policy",
+      "leadership",
+      "current affairs"
+    ],
+    "required_qualifications": [
+      "Graduation from a recognised university in any discipline",
+      "Meet the age and attempt limits in the official notification"
+    ],
+    "school_subjects": [
+      "English",
+      "History",
+      "Geography",
+      "Political Science"
+    ],
+    "ug_options": [
+      "Any graduation (3 years)"
+    ],
+    "pg_options": [
+      "Any postgraduate degree (optional)"
+    ],
+    "entrance_exams": [
+      "UPSC Civil Services Examination (preliminary, main and interview)"
+    ],
+    "skills": [
+      "Analytical writing",
+      "Decision making",
+      "Public communication",
+      "Knowledge of current affairs"
+    ],
+    "career_progression": [
+      "Probationer",
+      "District-level or department posting",
+      "Secretary or senior administrator"
+    ],
+    "employment_sectors": [
+      "Central and state government",
+      "Police services",
+      "Foreign service",
+      "Public policy bodies"
+    ],
+    "government_jobs": [
+      "Indian Administrative Service, Indian Police Service and Indian Foreign Service through UPSC"
+    ],
+    "higher_education": [
+      "Public policy and administration programmes"
+    ],
+    "related_careers": [
+      "lawyer",
+      "school-teacher"
+    ],
+    "official_resources": [
+      {
+        "label": "Union Public Service Commission",
+        "url": "https://upsc.gov.in"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "commercial-pilot",
+    "name": "Commercial Pilot",
+    "category": "Aviation",
+    "industry": "Civil aviation",
+    "description": "Flies passenger or cargo aircraft for airlines. Pilots must hold licences issued by the aviation regulator and pass regular medical checks.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Science"
+    ],
+    "interests": [
+      "aviation",
+      "machines",
+      "travel",
+      "decision making under pressure"
+    ],
+    "required_qualifications": [
+      "Class 12 with Physics and Mathematics and English",
+      "Class 1 medical certificate from an approved examiner",
+      "Minimum age as set by the aviation regulator"
+    ],
+    "school_subjects": [
+      "Physics",
+      "Mathematics",
+      "English"
+    ],
+    "ug_options": [
+      "Graduation is not mandatory. Flying training is taken at approved flying schools."
+    ],
+    "pg_options": [
+      "Not applicable"
+    ],
+    "entrance_exams": [
+      "Flying school admission tests (vary by institute)",
+      "DGCA licence examinations"
+    ],
+    "skills": [
+      "Situational awareness",
+      "Radio communication",
+      "Calm decision making",
+      "Teamwork in the cockpit"
+    ],
+    "career_progression": [
+      "Trainee first officer",
+      "First officer",
+      "Captain"
+    ],
+    "employment_sectors": [
+      "Airlines",
+      "Cargo operators",
+      "Charter and private aviation",
+      "Training organisations"
+    ],
+    "government_jobs": [
+      "Pilot roles in public sector airlines through recruitment"
+    ],
+    "higher_education": [
+      "Instructor rating",
+      "Aviation management programmes"
+    ],
+    "related_careers": [
+      "civil-engineer",
+      "hotel-manager"
+    ],
+    "official_resources": [
+      {
+        "label": "Directorate General of Civil Aviation",
+        "url": "https://www.dgca.gov.in"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "bank-probationary-officer",
+    "name": "Bank Probationary Officer",
+    "category": "Banking and Insurance",
+    "industry": "Banking",
+    "description": "Works in branch and head-office roles in a bank, handling customer accounts, loans and financial products.",
+    "entry_level": "Graduation",
+    "streams": [
+      "Any stream"
+    ],
+    "interests": [
+      "finance",
+      "customer service",
+      "numbers",
+      "leadership"
+    ],
+    "required_qualifications": [
+      "Graduation in any discipline",
+      "Meet the age limit in the official notification"
+    ],
+    "school_subjects": [
+      "Mathematics",
+      "English",
+      "Economics"
+    ],
+    "ug_options": [
+      "Any graduation (3 years)"
+    ],
+    "pg_options": [
+      "MBA in Banking and Finance",
+      "PGDM"
+    ],
+    "entrance_exams": [
+      "IBPS PO",
+      "SBI PO"
+    ],
+    "skills": [
+      "Numerical ability",
+      "Customer handling",
+      "Banking regulations",
+      "Quick decision making"
+    ],
+    "career_progression": [
+      "Probationary officer",
+      "Branch manager",
+      "Senior manager or regional head"
+    ],
+    "employment_sectors": [
+      "Public sector banks",
+      "Private banks",
+      "Cooperative banks",
+      "Insurance companies"
+    ],
+    "government_jobs": [
+      "Probationary officer posts in public sector banks through IBPS and SBI"
+    ],
+    "higher_education": [
+      "MBA in Banking",
+      "Certifications in risk management"
+    ],
+    "related_careers": [
+      "chartered-accountant",
+      "data-scientist"
+    ],
+    "official_resources": [
+      {
+        "label": "Institute of Banking Personnel Selection",
+        "url": "https://www.ibps.in"
+      },
+      {
+        "label": "State Bank of India careers",
+        "url": "https://sbi.co.in"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "journalist",
+    "name": "Journalist",
+    "category": "Journalism and Media",
+    "industry": "Media",
+    "description": "Researches, reports and writes news stories, features and analysis for print, broadcast and digital media.",
+    "entry_level": "Graduation",
+    "streams": [
+      "Arts / Humanities",
+      "Any stream"
+    ],
+    "interests": [
+      "writing",
+      "news",
+      "current affairs",
+      "storytelling"
+    ],
+    "required_qualifications": [
+      "Graduation in any discipline",
+      "Strong writing and reporting skills, shown through a portfolio"
+    ],
+    "school_subjects": [
+      "English",
+      "Hindi or a regional language",
+      "History",
+      "Political Science"
+    ],
+    "ug_options": [
+      "BA in Journalism or Mass Communication",
+      "BJMC (3 years)",
+      "Any graduation followed by a diploma in journalism"
+    ],
+    "pg_options": [
+      "MA in Journalism or Mass Communication"
+    ],
+    "entrance_exams": [
+      "No single national entrance exam. Many universities hold their own entrance tests."
+    ],
+    "skills": [
+      "Reporting and interviewing",
+      "Fact checking",
+      "Writing for different formats",
+      "Digital tools"
+    ],
+    "career_progression": [
+      "Trainee reporter",
+      "Correspondent",
+      "Editor or bureau chief"
+    ],
+    "employment_sectors": [
+      "Newspapers",
+      "Television",
+      "Digital news",
+      "Public relations and communications"
+    ],
+    "government_jobs": [
+      "Information officer posts through public service commissions"
+    ],
+    "higher_education": [
+      "MA in Journalism",
+      "Specialist courses in data journalism or documentary film"
+    ],
+    "related_careers": [
+      "lawyer",
+      "graphic-designer"
+    ],
+    "official_resources": [
+      {
+        "label": "Check university admission pages for journalism programmes",
+        "url": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "graphic-designer",
+    "name": "Graphic Designer",
+    "category": "Architecture and Design",
+    "industry": "Design and advertising",
+    "description": "Creates visual communication such as logos, posters, packaging, websites and advertising campaigns.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Any stream"
+    ],
+    "interests": [
+      "art",
+      "drawing",
+      "colour",
+      "digital tools",
+      "creativity"
+    ],
+    "required_qualifications": [
+      "Class 12 in any stream",
+      "Entrance test or portfolio review for design institutes"
+    ],
+    "school_subjects": [
+      "Art",
+      "English",
+      "Computer Science"
+    ],
+    "ug_options": [
+      "B.Des (4 years)",
+      "Bachelor of Visual Arts or Fine Arts (3 years)"
+    ],
+    "pg_options": [
+      "M.Des",
+      "MA in Visual Communication"
+    ],
+    "entrance_exams": [
+      "NID DAT",
+      "NIFT entrance examination",
+      "University design entrance tests"
+    ],
+    "skills": [
+      "Typography",
+      "Adobe creative tools or equivalent",
+      "Colour theory",
+      "Client briefing"
+    ],
+    "career_progression": [
+      "Junior designer",
+      "Senior designer",
+      "Creative director"
+    ],
+    "employment_sectors": [
+      "Advertising agencies",
+      "Design studios",
+      "In-house brand teams",
+      "Freelance work"
+    ],
+    "government_jobs": [
+      "Design posts in public sector media and publishing organisations through recruitment"
+    ],
+    "higher_education": [
+      "M.Des",
+      "Specialist courses in UX or motion design"
+    ],
+    "related_careers": [
+      "architect",
+      "journalist"
+    ],
+    "official_resources": [
+      {
+        "label": "National Institute of Design",
+        "url": "https://www.nid.edu"
+      },
+      {
+        "label": "National Institute of Fashion Technology",
+        "url": "https://nift.ac.in"
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "hotel-manager",
+    "name": "Hotel Manager",
+    "category": "Hospitality and Tourism",
+    "industry": "Hospitality",
+    "description": "Runs hotel operations, including guest services, staff, budgets and food and beverage management.",
+    "entry_level": "Class 12",
+    "streams": [
+      "Any stream"
+    ],
+    "interests": [
+      "hospitality",
+      "people",
+      "travel",
+      "organisation"
+    ],
+    "required_qualifications": [
+      "Class 12 in any stream",
+      "Entrance test for hotel management institutes"
+    ],
+    "school_subjects": [
+      "English",
+      "Mathematics",
+      "Home Science or Food Technology (helpful)"
+    ],
+    "ug_options": [
+      "Bachelor of Hotel Management (BHM, 4 years)",
+      "Diploma in Hotel Management"
+    ],
+    "pg_options": [
+      "MBA in Hospitality Management"
+    ],
+    "entrance_exams": [
+      "NCHM JEE (National Council for Hotel Management)",
+      "Institute-specific entrance tests"
+    ],
+    "skills": [
+      "Guest relations",
+      "Budgeting",
+      "Team leadership",
+      "Languages"
+    ],
+    "career_progression": [
+      "Management trainee",
+      "Department head",
+      "General manager"
+    ],
+    "employment_sectors": [
+      "Hotels and resorts",
+      "Cruise lines",
+      "Airlines catering",
+      "Tourism boards"
+    ],
+    "government_jobs": [
+      "Hospitality posts in government tourism corporations through recruitment"
+    ],
+    "higher_education": [
+      "MBA in Hospitality",
+      "Culinary and specialist management courses"
+    ],
+    "related_careers": [
+      "commercial-pilot",
+      "school-teacher"
+    ],
+    "official_resources": [
+      {
+        "label": "National Council for Hotel Management and Catering Technology",
+        "url": null
+      }
+    ],
+    "review_status": "draft"
+  }
+]
